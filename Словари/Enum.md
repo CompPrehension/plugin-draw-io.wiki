@@ -5,7 +5,7 @@
 - имя связи в Resource Description Framework (далее RDF), задающую порядок вариантов перечисления (только если перечисление является линейным).
 
 Пример заполнения словаря представлен ниже.
-[[enum_constructor.png]]
+[[/images/dictionaries/enum_constructor.png]]
 
 Примеры:
 - имя перечисления: state; список возможных значений: unevaluated, evaluated, used, omitted; является ли перечисление линейным: да; имя связи в RDF: state_next;
